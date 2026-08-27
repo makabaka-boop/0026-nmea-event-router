@@ -1,0 +1,8 @@
+.git
+.gitignore
+*.zip
+bin/
+data/
+vendor/
+dist/
+*.log
